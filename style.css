@@ -1,0 +1,322 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #faf6ee;
+    color: #1b2a41;
+    font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Playfair Display", serif;
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 16px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+p+p {
+    margin-top: 16px;
+}
+
+a {
+    color: #8c2f39;
+}
+
+img {
+    display: block;
+}
+
+svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.filled {
+    fill: currentColor;
+    stroke: none;
+}
+
+.line {
+    width: 64px;
+    height: 8px;
+    background: #e0b04a;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 64px 24px;
+    background: #1b2a41;
+    color: #faf6ee;
+}
+
+nav {
+    padding: 16px 24px;
+    border-bottom: 1px solid #8c2f39;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 16px;
+    border: 1px solid #8c2f39;
+    border-radius: 24px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 24px 0;
+}
+
+section {
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.number {
+    margin-bottom: 8px;
+    color: #8c2f39;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+figure {
+    margin-bottom: 24px;
+}
+
+figure img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: #5a5a5a;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+}
+
+.author {
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.author h2 {
+    margin-bottom: 32px;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.profile img {
+    flex-shrink: 0;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 35%;
+}
+
+.profile p {
+    margin-bottom: 16px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #8c2f39;
+    border-radius: 24px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 48px 24px;
+    background: #1b2a41;
+    color: #faf6ee;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.contacts a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 48px;
+    color: #faf6ee;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.contacts svg {
+    color: #e0b04a;
+}
+
+.top-button {
+    padding: 16px 24px;
+    background: #8c2f39;
+    border-radius: 8px;
+    color: #faf6ee;
+    text-decoration: none;
+}
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 56px;
+        line-height: 64px;
+    }
+
+    h2,
+    h3 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    header {
+        align-items: center;
+        padding: 96px 120px;
+        text-align: center;
+    }
+
+    header p {
+        line-height: 28px;
+    }
+
+    nav {
+        padding: 16px 120px;
+        overflow-x: visible;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    nav a {
+        padding: 0 8px;
+        border: none;
+        border-radius: 0;
+    }
+
+    main {
+        padding: 32px 0;
+    }
+
+    section {
+        padding: 32px 24px;
+    }
+
+    figcaption {
+        text-align: left;
+    }
+
+    .author {
+        padding: 64px 24px;
+        text-align: left;
+    }
+
+    .profile {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .profile img {
+        width: 192px;
+        height: 192px;
+    }
+
+    .icons {
+        justify-content: flex-start;
+    }
+
+    footer {
+        padding: 48px 120px;
+    }
+
+    .contacts {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 32px;
+    }
+}
